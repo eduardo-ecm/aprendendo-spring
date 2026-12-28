@@ -5,7 +5,6 @@ import com.javanauta.aprendendospring.infrastructure.exceptions.ConflictExceptio
 import com.javanauta.aprendendospring.infrastructure.exceptions.ResourceNotFoundException;
 import com.javanauta.aprendendospring.infrastructure.repository.UsuarioRepository;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -51,4 +50,5 @@ public class UsuarioService {
     public void deletaUsuarioPorEmail(String email) {
         usuarioRepository.deleteByEmail(email);
     }
+
 }
